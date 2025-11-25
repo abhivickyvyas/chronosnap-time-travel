@@ -1,0 +1,39 @@
+{
+  "name": "chronosnap-time-travel",
+  "version": "1.0.0",
+  "description": "A time-travel photo booth application powered by Google Gemini 2.5 Flash Image API, allowing users to transform selfies into historical eras.",
+  "main": "index.tsx",
+  "author": "ChronoSnap Team",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@google/genai": "^1.30.0",
+    "lucide-react": "^0.554.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "keywords": [
+    "gemini",
+    "ai",
+    "generative-ai",
+    "react",
+    "image-generation",
+    "time-travel"
+  ]
+}
